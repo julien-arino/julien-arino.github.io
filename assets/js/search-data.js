@@ -399,6 +399,13 @@ ninja.data = [{
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/math8430/";
             },},{
+        id: 'social-arxiv',
+        title: 'arXiv',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://arxiv.org/a/arino_j_1.html", "_blank");
+        },
+      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
