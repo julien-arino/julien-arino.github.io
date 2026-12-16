@@ -303,11 +303,6 @@ ninja.data = [{
           description: "A short course on Mathematical Epidemiology taught at Arba Minch (Ethiopia) in December 2023.",
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/grad-3MC-2023-12-Arba-Minch/";
-            },},{id: "teaching-3mc-african-mathematical-school-on-quantitative-biology",
-          title: '3MC African Mathematical School on Quantitative Biology',
-          description: "3MC African Mathematical School on Quantitative Biology - Applications in Epidemiology, Ecology and Cancer",
-          section: "Teaching",handler: () => {
-              window.location.href = "/teaching/grad-3MC-2024-02-Potch/";
             },},{id: "teaching-introduction-to-mathematical-epidemiology-icms-edinburgh-2024",
           title: 'Introduction to Mathematical Epidemiology (ICMS Edinburgh 2024)',
           description: "A short course on Mathematical Epidemiology taught at ICMS (Edinburgh) in December 2024.",
