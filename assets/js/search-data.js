@@ -313,6 +313,11 @@ ninja.data = [{
           description: "A short course on Mathematical Epidemiology taught at ICMS (Edinburgh) in December 2024.",
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/grad-3MC-2024-12-ICMS/";
+            },},{id: "teaching-mathematical-modelling-in-days-of-llms-and-genai-arba-minch-2026",
+          title: 'Mathematical modelling in days of LLMs and genAI (Arba Minch 2026)',
+          description: "A mini-course on mathematical modelling in days of LLMs and genAI taught at the 3MC-PIMS-SIMONS Summer School at Arba Minch University (Ethiopia) in December 2026.",
+          section: "Teaching",handler: () => {
+              window.location.href = "/teaching/grad-3MC-2026-12-Arba-Minch/";
             },},{id: "teaching-mathematical-epidemiology",
           title: 'Mathematical Epidemiology',
           description: "3MC course taught in South Africa in April 2022.",
@@ -373,8 +378,8 @@ ninja.data = [{
           description: "Introduction to Mathematical Modelling.",
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/math3820/";
-            },},{id: "teaching-math-4730-7370",
-          title: 'MATH 4730-7370',
+            },},{id: "teaching-math-4370-7370",
+          title: 'MATH 4370-7370',
           description: "Linear Algebra and Matrix Analysis.",
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/math4730/";
