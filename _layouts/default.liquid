@@ -2,6 +2,25 @@
 <html lang="{{ site.lang }}">
   <!-- Head -->
   <head>
+    {% if page.url == '/404.html' %}
+      <script>
+        (function () {
+          var prefix = "/3MC-mathematical-modelling-in-biology";
+          var path = window.location.pathname;
+          var lower = path.toLowerCase();
+          var lowerPrefix = prefix.toLowerCase();
+          if (lower === lowerPrefix || lower.indexOf(lowerPrefix + "/") === 0) {
+            var rest = path.slice(prefix.length).replace(/^\/+/, "");
+            window.location.replace(
+              "https://umanitoba-mathbio.github.io/3MC-2023-NWU-math-modelling-in-biology/" +
+                rest +
+                window.location.search +
+                window.location.hash
+            );
+          }
+        })();
+      </script>
+    {% endif %}
     {% if page.redirect %}
       {% if page.redirect == true %}
         {% assign redirect = site.baseurl | append: '/' %}
