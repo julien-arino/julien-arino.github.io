@@ -3,6 +3,7 @@
 # the socials will be displayed in the order they are defined here
 
 # acm_id: # your dl.acm.org/profile/id
+arxiv_id: arino_j_1 # your arXiv author ID
 # blogger_url: # your blogger URL
 # bluesky_url: # your bluesky URL
 # dblp_url: # your DBLP profile url
@@ -12,6 +13,7 @@ email: julien.arino-UM@pm.me # your email address
 # flickr_id: # your flickr id
 github_username: julien-arino # your GitHub user name
 # gitlab_username: # your GitLab user name
+# hal_id: # your HAL id (https://hal.science/)
 # ieee_id: # your ieeexplore.ieee.org/author/id
 # inspirehep_id: # Inspire HEP author ID
 # instagram_id: # your instagram id
