@@ -323,11 +323,6 @@ ninja.data = [{
           description: "3MC course taught in South Africa in April 2022.",
           section: "Teaching",handler: () => {
               window.location.href = "/teaching/grad-3MC-course-2022/";
-            },},{id: "teaching-mathematical-biology",
-          title: 'Mathematical Biology',
-          description: "3MC African Mathematical School South Africa in March 2023.",
-          section: "Teaching",handler: () => {
-              window.location.href = "/teaching/grad-3MC-school-2023/";
             },},{id: "teaching-introduction-à-l-39-épidémiologie-mathématique-cimad-n-39-djaména-2025",
           title: 'Introduction à l&amp;#39;épidémiologie mathématique (CIMAD N&amp;#39;Djaména 2025)',
           description: "Un petit cours d&#39;épidémiologie mathématique enseigné en novembre 2025 à N&#39;Djaména.",
