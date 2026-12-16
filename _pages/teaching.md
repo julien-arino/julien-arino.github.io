@@ -9,7 +9,7 @@ horizontal: true
 ---
 
 <!-- pages/teaching.md -->
-<div class="projects">
+<div class="projects teaching">
 {%- if site.enable_teaching_categories and page.display_categories %}
   <!-- Display categorized teaching -->
   {%- for category in page.display_categories %}
@@ -18,12 +18,10 @@ horizontal: true
   {%- assign sorted_teaching = categorized_teaching | sort: "importance" %}
   <!-- Generate cards for each teaching -->
   {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-2">
-    {%- for teaching in sorted_teaching -%}
-      {% include teaching_horizontal.liquid %}
-    {%- endfor %}
-    </div>
+  <div class="row row-cols-1 row-cols-md-2">
+  {%- for teaching in sorted_teaching -%}
+    {% include teaching_horizontal.liquid %}
+  {%- endfor %}
   </div>
   {%- else -%}
   <div class="grid">
@@ -39,12 +37,10 @@ horizontal: true
   {%- assign sorted_teaching = site.teaching | sort: "importance" -%}
   <!-- Generate cards for each teaching -->
   {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-2">
-    {%- for teaching in sorted_teaching -%}
-      {% include teaching_horizontal.liquid %}
-    {%- endfor %}
-    </div>
+  <div class="row row-cols-1 row-cols-md-2">
+  {%- for teaching in sorted_teaching -%}
+    {% include teaching_horizontal.liquid %}
+  {%- endfor %}
   </div>
   {%- else -%}
   <div class="grid">

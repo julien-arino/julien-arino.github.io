@@ -1,13 +1,13 @@
 <div class="col mb-4">
   <a href="{% if teaching.redirect %}{{ teaching.redirect }}{% else %}{{ teaching.url | relative_url }}{% endif %}">
     <div class="card h-100 hoverable">
-      <div class="row no-gutters">
+      <div class="row no-gutters h-100">
         {% if teaching.img %}
-          <div class="col-md-6">
-            {% include figure.liquid loading="eager" path=teaching.img sizes="(min-width: 768px) 156px, 50vw" alt="teaching thumbnail" class="card-img" %}
+          <div class="col-sm-4 teaching-thumb">
+            {% include figure.liquid loading="eager" path=teaching.img sizes="(min-width: 768px) 140px, 50vw" alt="teaching thumbnail" class="card-img" %}
           </div>
         {% endif %}
-        <div class="{% if teaching.img %}col-md-6{% else %}col-md-12{% endif %}">
+        <div class="{% if teaching.img %}col-sm-8{% else %}col-12{% endif %}">
           <div class="card-body">
             <h3 class="card-title">{{ teaching.title }}</h3>
             <p class="card-text">{{ teaching.description }}</p>
