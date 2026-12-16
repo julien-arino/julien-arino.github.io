@@ -18,7 +18,7 @@ horizontal: true
   {%- assign sorted_teaching = categorized_teaching | sort: "importance" %}
   <!-- Generate cards for each teaching -->
   {% if page.horizontal -%}
-  <div class="row row-cols-1 row-cols-md-2">
+  <div class="row row-cols-2">
   {%- for teaching in sorted_teaching -%}
     {% include teaching_horizontal.liquid %}
   {%- endfor %}
@@ -37,7 +37,7 @@ horizontal: true
   {%- assign sorted_teaching = site.teaching | sort: "importance" -%}
   <!-- Generate cards for each teaching -->
   {% if page.horizontal -%}
-  <div class="row row-cols-1 row-cols-md-2">
+  <div class="row row-cols-2">
   {%- for teaching in sorted_teaching -%}
     {% include teaching_horizontal.liquid %}
   {%- endfor %}
